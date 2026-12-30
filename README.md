@@ -2,18 +2,32 @@
 
 <div align="center">
 
-### Computer Engineering Student · Full-Stack Developer · Cloudflare Developer
+<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:0f172a,50:1d4ed8,100:06b6d4&text=Hossein%20Seyed%20Bagheri&fontSize=42&fontColor=ffffff&fontAlignY=45&animation=fadeIn&stroke=1e40af&strokeWidth=1" width="100%" alt="Hossein Seyed Bagheri"/>
 
-Building web applications, AI-powered tools, and real-time systems with a focus on backend architecture, performance, and thoughtful user experiences.
+### Computer Engineering Student · Software Developer
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-hossein.my.id-2f88ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hossein.my.id)
-[![Hossein OS](https://img.shields.io/badge/Explore-Hossein_OS-6f42c1?style=for-the-badge&logo=windows&logoColor=white)](https://hosseinb1111.github.io/Hossein-OS/)
-[![Persian Website](https://img.shields.io/badge/فارسی-fa.hossein.my.id-444444?style=for-the-badge)](https://fa.hossein.my.id)
+Building web applications, AI-powered tools, and real-time systems.
 
-[![GitHub followers](https://img.shields.io/github/followers/hosseinb1111?style=social)](https://github.com/hosseinb1111)
-[![GitHub stars](https://img.shields.io/github/stars/hosseinb1111?style=social)](https://github.com/hosseinb1111)
+I enjoy exploring how software works under the hood, designing reliable backend architectures, and turning ideas into useful products.
 
-**Currently looking for junior developer opportunities and internships.**
+<br/>
+
+<a href="https://hossein.my.id">
+  <img src="https://img.shields.io/badge/PORTFOLIO-2f88ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="https://hosseinb1111.github.io/Hossein-OS/">
+  <img src="https://img.shields.io/badge/EXPLORE_HOSSEIN_OS-6f42c1?style=for-the-badge&logo=windows&logoColor=white" alt="Hossein OS"/>
+</a>
+<a href="https://fa.hossein.my.id">
+  <img src="https://img.shields.io/badge/فارسی-444444?style=for-the-badge" alt="Persian website"/>
+</a>
+
+<br/><br/>
+
+[![GitHub followers](https://img.shields.io/github/followers/hosseinb1111?style=flat-square&logo=github&label=Followers)](https://github.com/hosseinb1111)
+[![GitHub stars](https://img.shields.io/github/stars/hosseinb1111?style=flat-square&logo=github&label=Stars)](https://github.com/hosseinb1111)
+
+**Open to junior developer opportunities and internships.**
 
 </div>
 
@@ -21,175 +35,212 @@ Building web applications, AI-powered tools, and real-time systems with a focus 
 
 ## About Me
 
-I'm a computer engineering student interested in building practical software and understanding how things work under the hood.
+I'm a computer engineering student passionate about software engineering, backend development, and building things that solve real problems.
 
-My main interests include:
+My interests span several areas of development:
 
-- **Backend Engineering:** Designing APIs, server-side architectures, and reliable application logic.
-- **Cloudflare Ecosystem:** Building serverless applications with Workers, Durable Objects, KV, and R2.
-- **AI Integration:** Developing AI-powered applications with conversational interfaces, memory, and external tools.
-- **Real-Time Systems:** Working with WebSockets, persistent connections, and distributed application state.
-- **Frontend Development:** Creating interactive, responsive interfaces with attention to UI/UX.
+- **Backend Engineering:** API design, authentication, application architecture, and data management.
+- **Cloud Infrastructure:** Serverless applications and distributed systems using Cloudflare.
+- **Artificial Intelligence:** AI integrations, conversational applications, memory systems, and external tools.
+- **Real-Time Communication:** WebSockets, persistent connections, and distributed state.
+- **Frontend Engineering:** Interactive interfaces, modern web technologies, and thoughtful UI/UX.
 
-I enjoy taking an idea from concept to a working application, understanding its limitations, and improving it through iteration.
+I care about understanding the engineering decisions behind a product, not just making something that works.
 
-## Featured Projects
+## Selected Projects
 
-A selection of projects I've designed, developed, and deployed.
+A closer look at some of the applications and systems I've built.
 
-### 01. System AI
+### 01 / System AI
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit-2f88ff?style=flat-square)](https://ai.hossein.my.id)
-[![Source Code](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/hosseinb1111/cloudflare-based-AI)
+<a href="https://ai.hossein.my.id">
+  <img src="https://img.shields.io/badge/Live_Demo-Visit_Application-2563eb?style=flat-square" alt="Live Demo"/>
+</a>
+<a href="https://github.com/hosseinb1111/cloudflare-based-AI">
+  <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat-square&logo=github" alt="Source Code"/>
+</a>
 
 A full-stack AI chat application running on a single Cloudflare Worker.
 
-- Streaming AI responses and conversational interfaces.
-- Long-term conversation memory.
-- Integrated web search and image uploads.
-- Chat export and English/Persian interfaces.
-- Password hashing with PBKDF2 and signed authentication tokens.
+- Streaming AI responses.
+- Long-term conversational memory.
+- Web search and image uploads.
+- Chat export and bilingual English/Persian interface.
+- PBKDF2 password hashing and signed authentication tokens.
 
-**Technologies:** Cloudflare Workers · Workers AI · KV · R2
+`Cloudflare Workers` `Workers AI` `KV` `R2`
 
-### 02. WireChat
+### 02 / WireChat
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit-2f88ff?style=flat-square)](https://wirechat.hossein.my.id)
-[![Source Code](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/hosseinb1111/wire-chat)
+<a href="https://wirechat.hossein.my.id">
+  <img src="https://img.shields.io/badge/Live_Demo-Visit_Application-2563eb?style=flat-square" alt="Live Demo"/>
+</a>
+<a href="https://github.com/hosseinb1111/wire-chat">
+  <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat-square&logo=github" alt="Source Code"/>
+</a>
 
-An anonymous real-time chat application built around Cloudflare Durable Objects.
+An anonymous real-time chat application built with Cloudflare Durable Objects.
 
 - Dedicated Durable Object instances for individual rooms.
-- WebSocket-based real-time message broadcasting.
-- Persistent chat history using Durable Object SQLite.
+- WebSocket-based message broadcasting.
+- Persistent message history using Durable Object SQLite.
 - Shared room directory and room discovery.
-- Explicit documentation of security assumptions and limitations.
+- Documented security assumptions and limitations.
 
-**Technologies:** Cloudflare Workers · Durable Objects · SQLite · WebSockets
+`Cloudflare Workers` `Durable Objects` `SQLite` `WebSockets`
 
-### 03. Hossein OS
+### 03 / Hossein OS
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Explore-2f88ff?style=flat-square)](https://hosseinb1111.github.io/Hossein-OS/)
-[![Source Code](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/hosseinb1111/Hossein-OS)
+<a href="https://hosseinb1111.github.io/Hossein-OS/">
+  <img src="https://img.shields.io/badge/Live_Demo-Explore_Desktop-2563eb?style=flat-square" alt="Live Demo"/>
+</a>
+<a href="https://github.com/hosseinb1111/Hossein-OS">
+  <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat-square&logo=github" alt="Source Code"/>
+</a>
 
-An interactive portfolio designed to look and behave like a desktop operating system.
+A personal portfolio designed as an interactive desktop operating system.
 
 - Draggable application windows.
-- Interactive terminal.
+- Functional terminal interface.
 - Virtual file explorer.
 - Keyboard navigation and desktop interactions.
-- Built as a single HTML file without frontend frameworks.
+- Single HTML file without frontend frameworks.
 
-**Technologies:** HTML · CSS · Vanilla JavaScript
+`HTML` `CSS` `Vanilla JavaScript`
 
-### 04. File to Link
+### 04 / File to Link
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit-2f88ff?style=flat-square)](https://filetolink.hossein.my.id)
-[![Source Code](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/hosseinb1111/file-to-link)
+<a href="https://filetolink.hossein.my.id">
+  <img src="https://img.shields.io/badge/Live_Demo-Visit_Application-2563eb?style=flat-square" alt="Live Demo"/>
+</a>
+<a href="https://github.com/hosseinb1111/file-to-link">
+  <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat-square&logo=github" alt="Source Code"/>
+</a>
 
-A file-sharing application that turns uploaded files into shareable links with expiration support.
+A file-sharing application that transforms uploaded files into shareable links.
 
 - Batch file sharing.
 - Expiring download links.
-- Storage constraints and KV limitations documented.
-- Architecture considerations for migrating larger files to R2.
+- Documented KV storage constraints and limitations.
+- R2 migration considerations for larger files.
 - Continuous integration.
 
-**Technologies:** Cloudflare Workers · KV
+`Cloudflare Workers` `KV`
 
-### 05. Ping Monitor
+### 05 / Ping Monitor
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit-2f88ff?style=flat-square)](https://hosseinb1111.github.io/ping-monitor/)
-[![Source Code](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/hosseinb1111/ping-monitor)
+<a href="https://hosseinb1111.github.io/ping-monitor/">
+  <img src="https://img.shields.io/badge/Live_Demo-Open_Dashboard-2563eb?style=flat-square" alt="Live Demo"/>
+</a>
+<a href="https://github.com/hosseinb1111/ping-monitor">
+  <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat-square&logo=github" alt="Source Code"/>
+</a>
 
 A browser-based network monitoring dashboard focused on latency and jitter.
 
-- Measures HTTPS request timing.
-- Tracks latency and jitter.
-- Visualizes performance measurements.
-- Clearly distinguishes HTTP-based measurements from ICMP ping.
+- HTTPS request timing measurements.
+- Latency and jitter monitoring.
+- Performance visualization.
+- Explicitly distinguishes HTTP measurements from ICMP ping.
 
-**Technologies:** JavaScript · Cloudflare Workers
+`JavaScript` `Cloudflare Workers`
 
 ## More Projects
 
 | Project | Description |
 |:---|:---|
-| [Stack Master](https://stack-master.hossein.my.id) | Interactive 3D browser-based stacking game. |
-| [Groq Telegram Bot](https://github.com/hosseinb1111/groq-telegram-bot) | Telegram AI bot with streaming, image understanding, web search, and memory. |
+| [Stack Master](https://stack-master.hossein.my.id) | Interactive 3D browser stacking game. |
+| [Groq Telegram Bot](https://github.com/hosseinb1111/groq-telegram-bot) | AI Telegram bot with streaming, image understanding, web search, and memory. |
 | [Cloudflare Telegram AI Bot](https://github.com/hosseinb1111/tg-AI-bot-cloudflare-hosted-OSS-120B) | AI-powered Telegram bot hosted entirely on Cloudflare Workers. |
-| [Mystic 8-Ball](https://hosseinb1111.github.io/mystic-8-ball/) | Interactive browser-based fortune-telling toy. |
+| [Mystic 8-Ball](https://hosseinb1111.github.io/mystic-8-ball/) | Interactive browser-based fortune-telling application. |
 | [Random Adventure Generator](https://random-adventure-generator.hossein.my.id) | Generates random adventures and scenarios. |
 
 <!-- Add private TypeScript/PHP projects here when a public case study is available. -->
 
-## Tech Stack
+---
 
-**Languages**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Cloud & Infrastructure**
-
-![Cloudflare Workers](https://img.shields.io/badge/Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Durable Objects](https://img.shields.io/badge/Durable_Objects-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Cloudflare KV](https://img.shields.io/badge/KV-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Cloudflare R2](https://img.shields.io/badge/R2-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-
-**Tools & APIs**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-333333?style=flat-square)
-![Telegram API](https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=flat-square&logo=telegram&logoColor=white)
-![OpenRouter](https://img.shields.io/badge/OpenRouter-6467F2?style=flat-square)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
-
-## GitHub Statistics
+## Technology
 
 <div align="center">
 
+### Languages
+
+<img src="https://skillicons.dev/icons?i=js,ts,python,php,cpp,html,css,sql" alt="Programming languages"/>
+
+### Platforms & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=cloudflare,mysql,supabase,git,github,linux" alt="Platforms and tools"/>
+
+### Areas of Interest
+
+`Backend Development` · `Cloud Computing` · `AI Integration` · `Real-Time Systems` · `System Design` · `UI/UX`
+
+</div>
+
+---
+
+## GitHub Analytics
+
+<div align="center">
+
+### Contribution Overview
+
 <a href="https://github.com/hosseinb1111">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hosseinb1111&theme=github_dark" width="100%" alt="GitHub Profile Details"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=hosseinb1111&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" width="100%" alt="GitHub Statistics"/>
 </a>
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hosseinb1111&theme=github_dark" width="49%" alt="GitHub Statistics"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=hosseinb1111&theme=github_dark&utcOffset=3.5" width="49%" alt="Productive Time"/>
+### Languages & Development Activity
 
-<br/>
+<a href="https://github.com/hosseinb1111">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=hosseinb1111&layout=donut-vertical&langs_count=6&theme=tokyonight&hide_border=true" width="42%" alt="Most Used Languages"/>
+</a>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hosseinb1111&theme=github_dark" width="49%" alt="Repositories by Language"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hosseinb1111&theme=github_dark" width="49%" alt="Most Used Commit Languages"/>
+<a href="https://github.com/hosseinb1111">
+  <img src="https://streak-stats.demolab.com/?user=hosseinb1111&theme=tokyonight&hide_border=true&border_radius=10" width="56%" alt="GitHub Contribution Streak"/>
+</a>
+
+<br/><br/>
+
+### Contribution History
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=hosseinb1111&bg_color=1a1b27&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
 
 </div>
 
-## Currently Exploring
+---
 
-I'm focusing on improving my engineering fundamentals and building more reliable software.
+## Currently Working On
 
-- Deepening my understanding of backend architecture and system design.
+My current focus is becoming a stronger software engineer through deeper technical understanding and better engineering practices.
+
+- Exploring backend architecture and system design.
 - Improving testing strategies and CI/CD workflows.
-- Building more robust real-time applications.
-- Exploring practical AI integration and application security.
-- Documenting technical decisions and lessons learned from my projects.
+- Building more reliable real-time applications.
+- Learning more about application security.
+- Exploring practical AI integrations.
+- Documenting technical decisions and lessons learned.
+
+---
 
 ## Let's Connect
 
-I'm interested in collaborating on interesting projects, learning from other developers, and exploring opportunities in software engineering.
+I'm always interested in interesting engineering problems, meaningful collaborations, and opportunities to learn from other developers.
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Website-hossein.my.id-2f88ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hossein.my.id)
-[![GitHub](https://img.shields.io/badge/GitHub-hosseinb1111-181717?style=for-the-badge&logo=github)](https://github.com/hosseinb1111)
+<a href="https://hossein.my.id">
+  <img src="https://img.shields.io/badge/Website-hossein.my.id-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
+</a>
+<a href="https://github.com/hosseinb1111">
+  <img src="https://img.shields.io/badge/GitHub-hosseinb1111-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-**Building, learning, and improving one project at a time.**
+<br/><br/>
+
+**Building things. Understanding systems. Getting better every day.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=100&section=footer" width="100%" alt="Footer decoration"/>
 
 </div>
