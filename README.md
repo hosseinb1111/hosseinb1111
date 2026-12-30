@@ -1,5 +1,6 @@
+<div align="center">
 # Hossein Seyed Bagheri
-
+</div>
 <div align="center">
 
 ### Computer Engineering Student · Software Developer
