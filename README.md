@@ -1,6 +1,6 @@
- <div align="center">
+<div align="center">
 
-# HOSSEIN SEYED BAGHERI
+<h1>HOSSEIN SEYED BAGHERI</h1>
 
 ### Computer Engineering Student · Software Developer
 
@@ -19,27 +19,25 @@
 
 ---
 
-<h2 align="center">Featured Work</h2>
+## Featured Work
 
 | Project | Description | Technologies |
 |:---|:---|:---|
-| **[System AI](https://ai.hossein.my.id)** · [Source](https://github.com/hosseinb1111/cloudflare-based-AI) | Full-stack AI chat application with streaming, long-term memory, web search, image uploads, chat export, and bilingual UI. PBKDF2 password hashing and signed authentication tokens. | Workers, Workers AI, KV, R2 |
+| **[System AI](https://ai.hossein.my.id)** · [Source](https://github.com/hosseinb1111/cloudflare-based-AI) | Full-stack AI chat application with streaming, long-term memory, web search, image uploads, chat export, and bilingual UI. Includes PBKDF2 password hashing and signed authentication tokens. | Workers, Workers AI, KV, R2 |
 | **[WireChat](https://wirechat.hossein.my.id)** · [Source](https://github.com/hosseinb1111/wire-chat) | Anonymous real-time chat with dedicated Durable Objects, WebSocket broadcasting, persistent SQLite history, and shared room discovery. | Workers, Durable Objects, SQLite, WebSockets |
-| **[Hossein OS](https://hosseinb1111.github.io/Hossein-OS/)** · [Source](https://github.com/hosseinb1111/Hossein-OS) | Interactive desktop-style portfolio with draggable windows, terminal, virtual file explorer, and keyboard navigation. Single HTML file, no framework. | HTML, CSS, JavaScript |
-| **[File to Link](https://filetolink.hossein.my.id)** · [Source](https://github.com/hosseinb1111/file-to-link) | Batch file sharing with expiring links. Documents KV storage limits and R2 migration considerations. | Workers, KV |
-| **[Ping Monitor](https://hosseinb1111.github.io/ping-monitor/)** · [Source](https://github.com/hosseinb1111/ping-monitor) | Browser-based latency and jitter dashboard using HTTPS request timing, not ICMP. | JavaScript, Cloudflare Workers |
+| **[Hossein OS](https://hosseinb1111.github.io/Hossein-OS/)** · [Source](https://github.com/hosseinb1111/Hossein-OS) | Interactive desktop-style portfolio with draggable windows, terminal, virtual file explorer, and keyboard navigation. Built as a single HTML file without a framework. | HTML, CSS, JavaScript |
+| **[File to Link](https://filetolink.hossein.my.id)** · [Source](https://github.com/hosseinb1111/file-to-link) | Batch file sharing with expiring links, including KV storage limits and R2 migration considerations. | Workers, KV |
+| **[Ping Monitor](https://hosseinb1111.github.io/ping-monitor/)** · [Source](https://github.com/hosseinb1111/ping-monitor) | Browser-based latency and jitter dashboard using HTTPS request timing rather than ICMP. | JavaScript, Cloudflare Workers |
 
-<h2 align="center">More Projects</h2>
+## More Projects
 
 - **[Stack Master](https://stack-master.hossein.my.id)** · 3D browser stacking game.
 - **[Groq Telegram Bot](https://github.com/hosseinb1111/groq-telegram-bot)** · AI bot with streaming, image understanding, web search, and memory.
-- **[Cloudflare Telegram AI Bot](https://github.com/hosseinb1111/tg-AI-bot-cloudflare-hosted-OSS-120B)** · Telegram AI bot hosted entirely on Workers.
+- **[Cloudflare Telegram AI Bot](https://github.com/hosseinb1111/tg-AI-bot-cloudflare-hosted-OSS-120B)** · Telegram AI bot hosted entirely on Cloudflare Workers.
 - **[Mystic 8-Ball](https://hosseinb1111.github.io/mystic-8-ball/)** · Interactive browser toy.
 - **[Random Adventure Generator](https://random-adventure-generator.hossein.my.id)** · Random adventure and scenario generator.
 
-<h2 align="center">Tech Stack</h2>
-
-<div align="center">
+## Tech Stack
 
 **Languages**
 
@@ -63,45 +61,24 @@
 
 WebSockets · Telegram Bot API · Groq · OpenRouter · Tavily
 
-</div>
+## GitHub Statistics
 
-<h2 align="center">GitHub Statistics</h2>
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hosseinb1111&theme=github_dark)
 
-<div align="center">
+![GitHub Statistics](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hosseinb1111&theme=github_dark)
+![Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hosseinb1111&theme=github_dark)
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hosseinb1111&theme=github_dark" width="100%" alt="Profile Details"/>
+![GitHub Contribution Streak](https://streak-stats.demolab.com/?user=hosseinb1111&theme=github-dark-blue&hide_border=true)
 
-<br/>
+![Contribution Activity](https://github-readme-activity-graph.vercel.app/graph?username=hosseinb1111&theme=github-compact&hide_border=true&area=true)
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hosseinb1111&theme=github_dark" width="49%" alt="GitHub Statistics"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hosseinb1111&theme=github_dark" width="49%" alt="Languages"/>
+## Currently Working On
 
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=hosseinb1111&theme=github-dark-blue&hide_border=true" width="70%" alt="GitHub Contribution Streak"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hosseinb1111&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution Activity"/>
-
-</div>
-
-<h2 align="center">Currently Working On</h2>
-
-<div align="center">
-
-Going deeper into backend architecture, testing, and real-time systems.
-
-Improving CI/CD workflows, application security, and technical documentation.
-
-</div>
+- Going deeper into backend architecture, testing, and real-time systems.
+- Improving CI/CD workflows, application security, and technical documentation.
 
 ---
-
-<div align="center">
 
 [**Portfolio**](https://hossein.my.id) · [**GitHub**](https://github.com/hosseinb1111) · [**Persian Website**](https://fa.hossein.my.id)
 
 *Building, learning, and improving one project at a time.*
-
-</div>
