@@ -1,11 +1,10 @@
-<div align="center">
-Hossein Seyed Bagheri
-</div>
-<div align="center">
+ <div align="center">
+
+# HOSSEIN SEYED BAGHERI
 
 ### Computer Engineering Student · Software Developer
 
-Building web applications, AI tools, and real-time systems on Cloudflare's edge.
+**Building web applications, AI tools, and real-time systems on Cloudflare's edge.**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-hossein.my.id-2f88ff?style=flat-square)](https://hossein.my.id)
 [![Hossein OS](https://img.shields.io/badge/Interactive-Hossein%20OS-6f42c1?style=flat-square)](https://hosseinb1111.github.io/Hossein-OS/)
@@ -14,7 +13,7 @@ Building web applications, AI tools, and real-time systems on Cloudflare's edge.
 [![GitHub followers](https://img.shields.io/github/followers/hosseinb1111?style=social)](https://github.com/hosseinb1111)
 [![GitHub stars](https://img.shields.io/github/stars/hosseinb1111?style=social)](https://github.com/hosseinb1111)
 
-Looking for a junior developer or internship role.
+*Open to junior developer opportunities and internships.*
 
 </div>
 
